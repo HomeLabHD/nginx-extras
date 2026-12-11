@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1.7
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # renovate: datasource=apk depName=nginx
-ARG NGINX_VERSION=1.30.6-r0
+ARG NGINX_VERSION=1.30.9-r0
 
 LABEL maintainer="SoFMeRight <sofmeright@gmail.com>" \
       org.opencontainers.image.title="nginx-extras-oci" \
