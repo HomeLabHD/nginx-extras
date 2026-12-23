@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 # renovate: datasource=apk depName=nginx
 ARG NGINX_VERSION=1.30.9-r0
